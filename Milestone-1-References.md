@@ -6,6 +6,7 @@
 
 2. **AWS Shield**:
    - [Application Security - AWS](https://aws.amazon.com/solutions/cloud-foundations/capabilities/application-security/) 
+   - [AWS Shield Advanced Tutorial](https://www.youtube.com/watch?v=b1rOUehg4XA)
 
 3. **AWS WAF Ready Partners**:
    - [Protect Your Web Applications with AWS WAF Ready Partners](https://aws.amazon.com/blogs/apn/protect-your-web-applications-with-aws-waf-ready-partners/) 
