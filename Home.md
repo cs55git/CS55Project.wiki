@@ -9,9 +9,14 @@ Milestone 2: System Design
 Milestone 3: System Implementation
 Milestone 4: Cloud Security Solution
 
-### Topic Area: Securing Vulnerable Web Applications
 
-The topic area focuses on securing vulnerable web applications like DVWA (Damn Vulnerable Web Application) or Juice Shop using AWS infrastructure and security services. This approach emphasizes adding protective layers around the application without modifying its code.
+### Topic Area for Exploration
+Protecting Web Applications from Common Exploits and DDoS Attacks
+
+This topic focuses on securing web applications hosted on AWS from common vulnerabilities and Distributed Denial of Service (DDoS) attacks using AWS's comprehensive suite of security services. It involves implementing a layered security approach without modifying the application's source code, thus ensuring the integrity and functionality of the existing application while enhancing its security posture.
+
+### Relevance to Cloud Security
+Web applications are frequent targets of various cyberattacks that aim to exploit vulnerabilities, gain unauthorized access, or disrupt service availability. Protecting these applications is crucial to maintain their availability, integrity, and confidentiality. This project will explore and implement AWS services designed to safeguard web applications against such threats, ensuring robust security in a cloud environment.
 
 ### Relevant AWS Services
 
