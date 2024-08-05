@@ -41,23 +41,11 @@ The topic area focuses on securing vulnerable web applications like DVWA (Damn V
 ### Reference Links
 
 1. **AWS WAF with CloudFront**:
-   - [Use AWS WAF protections - Amazon CloudFront](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/distribution-web-awswaf.html) [1]
-   - [How AWS WAF works with Amazon CloudFront features](https://docs.aws.amazon.com/waf/latest/developerguide/cloudfront-features.html) [4]
+   - [Use AWS WAF protections - Amazon CloudFront](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/distribution-web-awswaf.html) 
+   - [How AWS WAF works with Amazon CloudFront features](https://docs.aws.amazon.com/waf/latest/developerguide/cloudfront-features.html) 
 
 2. **AWS Shield**:
-   - [Application Security - AWS](https://aws.amazon.com/solutions/cloud-foundations/capabilities/application-security/) [5]
+   - [Application Security - AWS](https://aws.amazon.com/solutions/cloud-foundations/capabilities/application-security/) 
 
 3. **AWS WAF Ready Partners**:
-   - [Protect Your Web Applications with AWS WAF Ready Partners](https://aws.amazon.com/blogs/apn/protect-your-web-applications-with-aws-waf-ready-partners/) [3]
-
-These resources provide detailed information on how to implement and configure AWS services to secure web applications effectively.
-
-Citations:
-[1] https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/distribution-web-awswaf.html
-[2] https://docs.aws.amazon.com/glossary/latest/reference/glos-chap.html
-[3] https://aws.amazon.com/blogs/apn/protect-your-web-applications-with-aws-waf-ready-partners/
-[4] https://docs.aws.amazon.com/waf/latest/developerguide/cloudfront-features.html
-[5] https://aws.amazon.com/solutions/cloud-foundations/capabilities/application-security/
-[6] https://www.reddit.com/r/aws/comments/aa7v1p/is_it_just_me_or_is_aws_is_a_nightmare_for/
-[7] https://aws.amazon.com/solutions/implementations/discovering-hot-topics-using-machine-learning/
-[8] https://stackoverflow.com/questions/20822021/amazon-ec2-instance-cant-update-or-use-yum
+   - [Protect Your Web Applications with AWS WAF Ready Partners](https://aws.amazon.com/blogs/apn/protect-your-web-applications-with-aws-waf-ready-partners/) 
