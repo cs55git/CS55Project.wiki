@@ -1,3 +1,10 @@
+
+![COSC55 Project](https://github.com/user-attachments/assets/dd756cdf-faa7-4e50-b383-3a347506c2be)
+
+https://lucid.app/lucidchart/404d309d-02c1-4ff9-8001-389ae0fb2dd0/edit?invitationId=inv_0d867a9e-e135-4557-8d18-27374a8b0f51
+
+
+
 #### **1. VPC and Subnet Configuration:**
    - **Create a VPC:**
      - Name: `VPC-TestingEnvironment`
