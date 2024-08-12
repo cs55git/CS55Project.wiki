@@ -65,8 +65,7 @@
      - **Name:** `ALB-TestingEnvironment`
      - **Subnets:** Associate with the `Public-Subnet`.
      - **Listeners:** HTTP and HTTPS (set up SSL/TLS if needed).
-     - **Target Group:** Include the `Pen-Testing-EC2` instances.
-
+     - **Target Group:** Include Java juice shop and have the ALB listen for the pen testing instances.
 #### **6. AWS Shield and WAF Configuration:**
    - **Enable AWS Shield Advanced:**
      - Attach to your `ALB-TestingEnvironment` for DDoS protection.
