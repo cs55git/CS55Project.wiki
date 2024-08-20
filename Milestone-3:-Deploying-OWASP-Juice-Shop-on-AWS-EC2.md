@@ -105,12 +105,8 @@ In this milestone, we successfully deployed the OWASP Juice Shop application on 
 <img width="1304" alt="Screenshot 2024-08-16 at 4 23 19 PM" src="https://github.com/user-attachments/assets/896df52b-330e-4936-b07c-e30a6bca632f">
 
 
-## 6. **Elastic IP and Bastion Server Setup**
-   - **Screenshot: Elastic IP Assignment**  
-     - **Label**: Elastic IP Assignment  
-     - **Description**: This screenshot captures the assignment of an Elastic IP address to the EC2 instance. The Elastic IP ensures that the instance has a consistent public IP address, allowing for reliable access to the web application hosted on the instance.
+## 6. **Bastion Server Setup**
 
-<img width="1295" alt="Screenshot 2024-08-16 at 4 32 12 PM" src="https://github.com/user-attachments/assets/8e4f475a-3e33-427a-a250-5d9b6b41a15c">
 
 
    - **Screenshot: Launch EC2 Bastion Server**  
