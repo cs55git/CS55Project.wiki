@@ -194,21 +194,21 @@ Your project submission is detailed and well-structured, but adding a section on
 After the deployment and configuration of the OWASP Juice Shop application and its associated AWS infrastructure, it was crucial to validate that all components were functioning correctly. This involved several key steps:
 
 ### **9.1. Validating Necessary Services**
-   - We verified that the OWASP Juice Shop web service was accessible and functioning as expected. This was done by navigating to the application’s URL and ensuring that all product pages loaded correctly, and that user interactions (e.g., adding items to the cart, logging in) were processed without errors.
+   - We verified that the OWASP Juice Shop web service was accessible and functioning as expected. This was done by navigating to the application’s URL and ensuring that all product pages loaded correctly, and that user interactions (e.g., adding items to the cart, logging in) were processed without errors. All pen testing instances were able to access the OWASP web application.
    - **Screenshot: OWASP Juice Shop Application Interface** illustrates that the application is running smoothly, displaying all intended products and user interfaces.
 
 <img width="1462" alt="Screenshot 2024-08-16 at 5 59 43 PM" src="https://github.com/user-attachments/assets/c1fcd4bc-1d31-4991-b8cf-dcbebae1defa">
 
 ### **9.2. Validating Network Access**
-   - We ensured that all network configurations allowed for proper communication between systems. For example, we validated that the EC2 instances within the private subnet could access necessary AWS services (e.g., S3, IAM) securely through the Internet Gateway or VPC endpoints as configured.
+   - We ensured that all network configurations allowed for proper communication between systems. For example, we validated that the EC2 instances within the private subnet could access necessary AWS services (e.g., S3, IAM) securely through the Internet Gateway or VPC endpoints as configured, and that all resources except the backup S3 bucket and internet gateway are contained within the VPC.
    - Testing also included verifying that the Bastion host could securely access instances in the private subnet, confirming that SSH access through the Bastion was functioning as intended. 
-   - **Screenshot SSH Connection to EC2 Instance** shows a successful SSH connection to the EC2 instance running Amazon Linux 2, which is critical for administrative tasks.
+   - **Screenshot SSH Connection to EC2 Instance** shows a successful SSH connection to the EC2 instance running Amazon Linux 2, which is critical for administrative tasks. 
 
 <img width="783" alt="Screenshot 2024-08-16 at 4 49 04 PM" src="https://github.com/user-attachments/assets/31a02c44-7f83-4ede-9f5c-0d3fa754cc21">
 
 
 ### **9.3. Validating Proper Authentication**
-   - We confirmed that IAM roles and policies were correctly assigned, ensuring that only authorized users and services had access to the EC2 instances and other AWS resources. This included testing the IAM roles created for Systems Manager and ensuring that EC2 instances could be managed without direct SSH access, thereby improving security.
+   - We confirmed that IAM roles and policies were correctly assigned, ensuring that only authorized users and services had access to the EC2 instances and other AWS resources. This included testing the IAM roles created for Systems Manager and ensuring that EC2 instances could be managed without direct SSH access, thereby improving security. We also ensured OWASP's internal database was working correctly by retrieving accounts that matched inputted credentials.
    - **Screenshot: IAM Role Configuration for EC2** and **Screenshot: Assigning IAM Permissions** demonstrate the configuration and assignment of the necessary permissions.
 
 <img width="1304" alt="Screenshot 2024-08-16 at 4 23 19 PM" src="https://github.com/user-attachments/assets/10ec10f4-df64-4af4-964d-829bbc56785f">
