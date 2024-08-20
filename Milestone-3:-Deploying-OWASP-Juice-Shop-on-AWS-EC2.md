@@ -67,8 +67,6 @@ In this milestone, we successfully deployed the OWASP Juice Shop application on 
 
 <img width="1069" alt="Screenshot 2024-08-16 at 3 51 08 PM" src="https://github.com/user-attachments/assets/66cb2e1c-91e9-489b-a8ee-9de6dd2a8dd0">
 
-
-
    - **Screenshot: Specify Group Details for Load Balancer**  
      - **Label**: Load Balancer Target Group Configuration  
      - **Description**: This screenshot captures the configuration of a target group for the COSC55 Application Load Balancer. The target group is named "COSC55TargetGroup" and is set to route traffic to instances within the specified VPC, using HTTP on port 80. This configuration is essential for directing traffic to the appropriate instances while performing health checks to ensure availability.
@@ -81,6 +79,14 @@ In this milestone, we successfully deployed the OWASP Juice Shop application on 
      - **Description**: This screenshot displays the launch configuration for an EC2 instance named "JavaJuiceShop." The instance is based on the Amazon Linux 2 AMI and is part of the COSC55 VPC. It is set to use a t2.small instance type, suitable for running the OWASP Juice Shop application. The configuration also includes the creation of a new key pair for SSH access.
 
 <img width="835" alt="Screenshot 2024-08-16 at 3 58 14 PM" src="https://github.com/user-attachments/assets/b1b39c74-4675-40dd-b2a1-4fd274f99a77">
+
+ - **Screenshots: Debian and Windows Instances Creation + Pen Testing**   
+     - **Description**: There are 2 Debian and 2 Windows instances all on the public subnet. The screenshots demonstrate their creation and all of them pinging/connecting to OWASP Juice Shop.
+
+<img width="850" alt="Screenshot 2024-08-16 at 5 50 52 PM" src="https://github.com/user-attachments/assets/76c9b452-7f0f-4ca9-b0ec-e3ffc60efdb8">
+<img width="635" alt="Screenshot 2024-08-16 at 5 53 55 PM" src="https://github.com/user-attachments/assets/b1c2f454-f057-4be3-83f8-df6f38791646">
+<img width="662" alt="Screenshot 2024-08-16 at 5 50 44 PM" src="https://github.com/user-attachments/assets/2ae4229a-7e77-4de2-9894-9594c76d1fa9">
+<img width="868" alt="Screenshot 2024-08-16 at 5 53 53 PM" src="https://github.com/user-attachments/assets/88b0322e-8da6-423f-8895-2c2b1e7c9cca">
 
 
    - **Screenshot: EC2 Instance Security Group Setup**  
