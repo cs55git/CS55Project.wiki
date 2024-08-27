@@ -35,7 +35,7 @@ To ensure that sensitive information stored in our S3 bucket was protected from 
 
 - **S3 Bucket Encryption Configuration:** After the KMS key was established, it was integrated with our S3 bucket to enforce server-side encryption (SSE) for all stored objects. This setup ensures that any data uploaded to the bucket is automatically encrypted using the KMS key, providing an additional layer of security. 
 
-<img width="589" alt="cvb" src="https://github.com/user-attachments/assets/5d6610bf-6946-49ad-9ab0-034afea37c1c">
+<img width="1316" alt="bnm" src="https://github.com/user-attachments/assets/4d4b6b4c-03c3-4e06-9af8-b534cce2a37a">
 <img width="2" alt="jkl" src="https://github.com/user-attachments/assets/83a959e0-bb28-4bc6-8cef-8e08c92b23e7">
 
 
