@@ -58,7 +58,9 @@ To ensure that sensitive information stored in our S3 bucket was protected from 
 #### 5. **IAM Policies and SSL/TLS Challenges**
 Although our plan included creating IAM policies for fine-grained access control, the AWS Academy Learner Lab role restrictions prevented this. The inability to create IAM policies and SSL certificates posed challenges. Specifically, the SSL certificate could not be attached to the ALB because domain registration and pointing were not allowed in our lab environment. Additionally, attempts to use DuckDNS were infeasible due to the private subnet configuration of the Juice Shop instance, requiring access through a bastion server.
 
-  <img width="514" alt="lap" src="https://github.com/user-attachments/assets/cbb1bb7f-3acd-4118-a255-77e39359da05">
+  
+<img width="915" alt="Screenshot 2024-08-27 at 6 36 09 PM" src="https://github.com/user-attachments/assets/f4cf91a4-a5d6-44ff-b8ae-134bf1df1928">
+
 
 #### 6. **Security Group Configurations and DDoS Testing**
 We configured security groups to ensure proper traffic routing to the ALB, which listens on port 80. Using the HOIC tool, we launched several DDoS attacks to test the robustness of our setup. The results were overwhelmingly positive, with AWS Shield blocking the vast majority of malicious traffic. The screenshots below detail the configuration of WAF rules and their priority.
