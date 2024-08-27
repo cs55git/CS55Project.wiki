@@ -90,12 +90,15 @@ We conducted extensive testing for XSS, SQL injection, and webhook vulnerabiliti
 
   <img width="1156" alt="e" src="https://github.com/user-attachments/assets/49369d1f-9290-444d-8ee3-b66620818067">
 
-- **Webhook XSS Rejection**: The webhook vulnerability test involved attempting to inject a script via a webhook URL. The WAF rules successfully blocked this attempt, as shown in the screenshot below.
 
-  <img width="1117" alt="g" src="https://github.com/user-attachments/assets/76f2b38b-6489-4858-a2e9-60881e4faa5c">
 
+  
 #### 9. **Webhook Vulnerability Testing**
 Testing for webhook vulnerabilities was performed as a part of our security assessment. The WAF effectively blocked unauthorized attempts to exploit this vector, further solidifying the security of the Juice Shop application in our test environment.
+
+- **Webhook XSS Rejection**: The webhook vulnerability test involved attempting to inject a script via a webhook URL. The WAF rules successfully blocked this attempt, as shown in the screenshot below.
+
+<img width="1117" alt="g" src="https://github.com/user-attachments/assets/76f2b38b-6489-4858-a2e9-60881e4faa5c">
 
 ### Conclusion
 Despite the limitations imposed by the AWS Academy Learner Lab, we successfully implemented a robust cloud security solution. Our configuration of WAF, Shield, KMS, and security groups, combined with thorough testing, demonstrates a comprehensive approach to securing a cloud-based application environment. The project documentation, including detailed screenshots and command snippets, is available on our project site, showcasing our work from research through implementation.
