@@ -95,9 +95,7 @@ The screenshot above shows an XSS attempt on a product review. After the review 
 
 - **SQL Injection Rejection**: During the SQL injection testing, attempts to manipulate the SQL query via the login field were effectively blocked, as indicated by the rejected request and error message shown in the screenshot below.
 
-  <img width="1156" alt="e" src="https://github.com/user-attachments/assets/49369d1f-9290-444d-8ee3-b66620818067">
-
-
+<img width="1117" alt="Screenshot 2024-08-23 at 6 37 46 PM" src="https://github.com/user-attachments/assets/1b1bfabc-ec4d-4e1a-8e99-5fdd2ca771a3">
 
   
 #### 9. **Webhook Vulnerability Testing**
