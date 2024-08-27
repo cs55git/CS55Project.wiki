@@ -52,7 +52,7 @@ We configured security groups to ensure proper traffic routing to the ALB, which
 
 
 #### 6. **WFUZZ Tool for Brute Force Testing**
-We installed and configured the WFUZZ tool on a Debian instance to perform brute force fuzzing against the Juice Shop application. Initially, WAF failed to block the first 900 requests, but upon reconfiguration, it successfully blocked all subsequent requests from the same IP address. Below we can see the setup process and results of the WFUZZ fuzzing attempts, including the installation command and the corresponding 403 Forbidden responses.
+We installed and configured the WFUZZ tool on a Debian instance to perform brute force fuzzing against the Juice Shop application. Initially, WAF failed to block the first 900 requests, but upon reconfiguration to include the rate limiter rule, it successfully blocked all subsequent requests from the same IP address. Below we can see the setup process and results of the WFUZZ fuzzing attempts, including the installation command and the corresponding 403 Forbidden responses.
 
 <img width="570" alt="p" src="https://github.com/user-attachments/assets/97d30ccd-0a33-44af-bf4c-b027367042ea">
 <img width="630" alt="l" src="https://github.com/user-attachments/assets/0926cb6b-1acb-4391-bf7d-9e94505f4235">
