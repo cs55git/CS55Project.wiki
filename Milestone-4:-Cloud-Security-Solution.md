@@ -22,14 +22,22 @@ We successfully created a WAF and attached it to the Application Load Balancer (
 
 #### 2. **AWS Shield Deployment**
 AWS Shield was attached to the ALB for DDoS protection. While Shield Advanced was considered, we opted against it due to cost constraints within the Learner Lab environment. Despite this, the standard AWS Shield provided substantial protection against various attack vectors, including volumetric attacks, as validated by our testing. 
+- **Implementation:** AWS Shield was attached to the Application Load Balancer (ALB) as our primary defense mechanism against DDoS attacks. AWS Shield provides always-on detection and automatic inline mitigations to minimize application downtime and latency.
+
+- **Cost Considerations:** Although AWS Shield Advanced offers enhanced DDoS protection features such as near real-time visibility, DDoS cost protection, and advanced attack mitigation, we opted for the standard version of AWS Shield due to cost constraints within the AWS Academy Learner Lab environment. This decision was made after carefully weighing the benefits of the advanced features against the budget limitations inherent in our lab environment.
 
 <img width="514" alt="lap" src="https://github.com/user-attachments/assets/81548eb6-51f4-45f7-9ec9-d4b5bc2cbc19">
 
-#### 3. **AWS KMS for Data Encryption**
-We implemented AWS Key Management Service (KMS) to encrypt data at rest within our S3 bucket. This ensures that sensitive information stored in the cloud is protected from unauthorized access. Screenshots below demonstrate the creation and configuration of the KMS key used for encrypting S3 data, ensuring robust data security.
+#### 3. AWS KMS for Data Encryption
+To ensure that sensitive information stored in our S3 bucket was protected from unauthorized access, we implemented AWS Key Management Service (KMS) for data encryption at rest.
 
-<img width="2" alt="jkl" src="https://github.com/user-attachments/assets/83a959e0-bb28-4bc6-8cef-8e08c92b23e7">
+- **KMS Key Creation:** We began by creating a customer-managed key (CMK) using AWS KMS. This key, identified by its alias 'JuiceShop', was configured to handle encryption and decryption of data within the S3 bucket. The creation process involved defining key administrative permissions, which were granted to specific IAM roles such as 'vocareum' and 'voclabs'. 
+
+- **S3 Bucket Encryption Configuration:** After the KMS key was established, it was integrated with our S3 bucket to enforce server-side encryption (SSE) for all stored objects. This setup ensures that any data uploaded to the bucket is automatically encrypted using the KMS key, providing an additional layer of security. 
+
 <img width="589" alt="cvb" src="https://github.com/user-attachments/assets/5d6610bf-6946-49ad-9ab0-034afea37c1c">
+<img width="2" alt="jkl" src="https://github.com/user-attachments/assets/83a959e0-bb28-4bc6-8cef-8e08c92b23e7">
+
 
 #### 4. **IAM Policies and SSL/TLS Challenges**
 Although our plan included creating IAM policies for fine-grained access control, the AWS Academy Learner Lab role restrictions prevented this. The inability to create IAM policies and SSL certificates posed challenges. Specifically, the SSL certificate could not be attached to the ALB because domain registration and pointing were not allowed in our lab environment. Additionally, attempts to use DuckDNS were infeasible due to the private subnet configuration of the Juice Shop instance, requiring access through a bastion server.
