@@ -81,8 +81,8 @@ We installed and configured the WFUZZ tool on a Debian instance to perform brute
 
 ####
 
- 8. **XSS, SQL Injection, and Webhook Vulnerability Testing**
-We conducted extensive testing for XSS, SQL injection, and webhook vulnerabilities. The tests revealed that our initial WAF setup needed further refinement, particularly for XSS protection. After modifying the WAF rules to include more robust XSS protection, subsequent tests confirmed the elimination of this vulnerability. Similarly, SQL injection tests showed that our protections were effective in preventing unauthorized database access.
+ 8. **XSS, SQL Injection Vulnerability Testing**
+We conducted extensive testing for XSS and SQL injection vulnerabilities. The tests revealed that our initial WAF setup needed further refinement, particularly for XSS protection. After modifying the WAF rules to include more robust XSS protection, subsequent tests confirmed the elimination of this vulnerability. Similarly, SQL injection tests showed that our protections were effective in preventing unauthorized database access.
 
 - **XSS Rejection**: One of the key indicators of successful XSS mitigation was the rejection of attempts to inject malicious scripts via the review submission process. The screenshot below shows that the submitted review, which contained a script tag, was not displayed after submission, confirming that the WAF rules blocked the attempt.
 
