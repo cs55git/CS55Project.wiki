@@ -34,7 +34,9 @@ One of the key aspects of our security testing involved simulating DDoS attacks 
 
 - **HOIC Tool Configuration**: The HOIC tool was set up on a Windows instance within our environment, configured to send a significant number of requests to the ALB. The goal was to observe how AWS Shield and WAF would handle this simulated DDoS attack.
 
-  <img width="476" alt="s" src="https://github.com/user-attachments/assets/8052041b-ee0c-4997-a2b2-359ae455b80b">
+   
+  <img width="993" alt="qwe" src="https://github.com/user-attachments/assets/dc7760ae-b623-4b02-8456-e02aa232343d">
+
 
 - **Traffic Monitoring and Analysis**: Although we were unable to utilize CloudFront for monitoring due to restrictions in the Learner Lab environment, we closely monitored the WAF and Shield consoles. The screenshots below detail the total number of requests, as well as the number of requests that were blocked and allowed. These metrics provided real-time insights into the performance of our security configurations during the DDoS simulation.
 
