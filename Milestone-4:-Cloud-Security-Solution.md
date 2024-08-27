@@ -84,9 +84,14 @@ We installed and configured the WFUZZ tool on a Debian instance to perform brute
  8. **XSS, SQL Injection Vulnerability Testing**
 We conducted extensive testing for XSS and SQL injection vulnerabilities. The tests revealed that our initial WAF setup needed further refinement, particularly for XSS protection. After modifying the WAF rules to include more robust XSS protection, subsequent tests confirmed the elimination of this vulnerability. Similarly, SQL injection tests showed that our protections were effective in preventing unauthorized database access.
 
+
 - **XSS Rejection**: One of the key indicators of successful XSS mitigation was the rejection of attempts to inject malicious scripts via the review submission process. The screenshot below shows that the submitted review, which contained a script tag, was not displayed after submission, confirming that the WAF rules blocked the attempt.
 
-  <img width="471" alt="a" src="https://github.com/user-attachments/assets/7109459c-ba0e-4d11-a41e-b25dbb6c9dce">
+<img width="472" alt="Screenshot 2024-08-23 at 9 41 14 PM" src="https://github.com/user-attachments/assets/7332d3cf-d460-47a8-a9b9-c03cefd50e0d">
+
+The screenshot above shows an XSS attempt on a product review. After the review was submitted, WAF blocked the POST request. The image below shows that the review was not posted to the site and the javascript alert did not fire.
+ 
+<img width="506" alt="Screenshot 2024-08-23 at 9 41 18 PM" src="https://github.com/user-attachments/assets/952c836d-05f8-46d2-a546-cd04b36be860">
 
 - **SQL Injection Rejection**: During the SQL injection testing, attempts to manipulate the SQL query via the login field were effectively blocked, as indicated by the rejected request and error message shown in the screenshot below.
 
@@ -98,9 +103,10 @@ We conducted extensive testing for XSS and SQL injection vulnerabilities. The te
 #### 9. **Webhook Vulnerability Testing**
 Testing for webhook vulnerabilities was performed as a part of our security assessment. The WAF effectively blocked unauthorized attempts to exploit this vector, further solidifying the security of the Juice Shop application in our test environment.
 
-- **Webhook XSS Rejection**: The webhook vulnerability test involved attempting to inject a script via a webhook URL. The WAF rules successfully blocked this attempt, as shown in the screenshot below.
+- **Webhook XSS Rejection**: The webhook vulnerability test involved attempting to inject a script via a webhook URL. The WAF rules successfully blocked this attempt to post a webhook through XSS. The code snippet used for the XSS attack is shown in the screenshot below.
 
-<img width="1117" alt="g" src="https://github.com/user-attachments/assets/76f2b38b-6489-4858-a2e9-60881e4faa5c">
+<img width="471" alt="Screenshot 2024-08-23 at 9 47 46 PM" src="https://github.com/user-attachments/assets/411d8f37-aad6-4a79-8acd-e2fe0b63ca91">
+
 
 ### Conclusion
 Despite the limitations imposed by the AWS Academy Learner Lab, we successfully implemented a robust cloud security solution. Our configuration of WAF, Shield, KMS, and security groups, combined with thorough testing, demonstrates a comprehensive approach to securing a cloud-based application environment. The project documentation, including detailed screenshots and command snippets, is available on our project site, showcasing our work from research through implementation.
