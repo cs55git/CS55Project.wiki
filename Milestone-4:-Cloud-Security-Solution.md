@@ -69,7 +69,10 @@ We configured security groups to ensure proper traffic routing. This included ad
 The security group for the pen-testing instances only had a connection to the juice shop instance through the ALB. Thus, the ALB acted as a secure intermediatary between the security groups of the juice shop instance and the pen-testing security group instances.
 
 #### 7. **WFUZZ Tool for Brute Force Testing**
-We installed and configured the WFUZZ tool on a Debian instance to perform brute force fuzzing against the Juice Shop application. Initially, WAF failed to block the first 900 requests, but upon reconfiguration to include the rate limiter rule, it successfully blocked all subsequent requests from the same IP address. Below we can see the setup process and results of the WFUZZ fuzzing attempts, including the installation command and the corresponding 403 Forbidden responses.
+We installed and configured the WFUZZ tool on a Debian instance to perform brute force fuzzing against the Juice Shop application. Initially, WAF failed to block the first 900 requests, but upon reconfiguration to include the rate limiter rule, it successfully blocked all subsequent requests from the same IP address. Below we can see the setup process and results of the WFUZZ fuzzing attempts, including the installation command and the corresponding 403 Forbidden responses. The template command for the fuzz attack was the following:
+
+wfuzz -c -z file,/usr/share/wordlists/dirb/common.txt --hc 404 http://<your-alb-dns-name>/FUZZ
+
 
 
   <img width="630" alt="l" src="https://github.com/user-attachments/assets/0926cb6b-1acb-4391-bf7d-9e94505f4235">
