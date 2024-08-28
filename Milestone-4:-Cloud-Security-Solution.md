@@ -48,9 +48,9 @@ One of the key aspects of our security testing involved simulating DDoS attacks 
 #### 4. **AWS KMS for Data Encryption**
 To ensure that sensitive information stored in our S3 bucket was protected from unauthorized access, we implemented AWS Key Management Service (KMS) for data encryption at rest.
 
-- **KMS Key Creation**: We began by creating a customer-managed key (CMK) using AWS KMS. This key, identified by its alias 'JuiceShop', was configured to handle encryption and decryption of data within the S3 bucket. The creation process involved defining key administrative permissions, which were granted to specific IAM roles such as 'vocareum' and 'voclabs'.
+- **KMS Key Creation**: We began by creating a customer-managed key (CMK) using AWS KMS. This key, identified by its alias 'JuiceShop', was configured to handle encryption and decryption of data within the S3 bucket.
 
-- **S3 Bucket Encryption Configuration**: After the KMS key was established, it was integrated with our S3 bucket to enforce server-side encryption (SSE) for all stored objects. This setup ensures that any data uploaded to the bucket is automatically encrypted using the KMS key, providing an additional layer of security.
+- **S3 Bucket Encryption Configuration**: After the KMS key was established, it was integrated with our S3 bucket to enforce server-side encryption (SSE) for all EC2 snapshots. This setup ensures that any data uploaded to the bucket is automatically encrypted using the KMS key, providing an additional layer of security.
 
   <img width="1316" alt="bnm" src="https://github.com/user-attachments/assets/4d4b6b4c-03c3-4e06-9af8-b534cce2a37a">
   <img width="2" alt="jkl" src="https://github.com/user-attachments/assets/83a959e0-bb28-4bc6-8cef-8e08c92b23e7">
@@ -59,19 +59,19 @@ To ensure that sensitive information stored in our S3 bucket was protected from 
 Although our plan included creating IAM policies for fine-grained access control, the AWS Academy Learner Lab role restrictions prevented this. The inability to create IAM policies and SSL certificates posed challenges. Specifically, the SSL certificate could not be attached to the ALB because domain registration and pointing were not allowed in our lab environment. Additionally, attempts to use DuckDNS were infeasible due to the private subnet configuration of the Juice Shop instance, requiring access through a bastion server.
 
   
-<img width="915" alt="Screenshot 2024-08-27 at 6 36 09 PM" src="https://github.com/user-attachments/assets/f4cf91a4-a5d6-44ff-b8ae-134bf1df1928">
+<img width="1299" alt="Screenshot 2024-08-23 at 3 03 21 PM" src="https://github.com/user-attachments/assets/91112efd-b416-4e04-9a1e-bc26926ec14f">
+
 
 
 #### 6. **Security Group Configurations and DDoS Testing**
-We configured security groups to ensure proper traffic routing to the ALB, which listens on port 80. Using the HOIC tool, we launched several DDoS attacks to test the robustness of our setup. The results were overwhelmingly positive, with AWS Shield blocking the vast majority of malicious traffic. The screenshots below detail the configuration of WAF rules and their priority.
+We configured security groups to ensure proper traffic routing. This included adding a listener to the ALB that would route inbound traffic on port 80 to the designated target group, which in this case was our juice shop EC2 instance. The juice shop application was ran in a docker container, so the EC2 instance would transfer traffic from port 80 that was recieved by the ALB to port 3000 for the docker container. 
 
-  <img width="476" alt="s" src="https://github.com/user-attachments/assets/8052041b-ee0c-4997-a2b2-359ae455b80b">
-  <img width="439" alt="r" src="https://github.com/user-attachments/assets/36d01703-fc28-4395-8c28-fcd7cb318b23">
+The security group for the pen-testing instances only had a connection to the juice shop instance through the ALB. Thus, the ALB acted as a secure intermediatary between the security groups of the juice shop instance and the pen-testing security group instances.
 
 #### 7. **WFUZZ Tool for Brute Force Testing**
 We installed and configured the WFUZZ tool on a Debian instance to perform brute force fuzzing against the Juice Shop application. Initially, WAF failed to block the first 900 requests, but upon reconfiguration to include the rate limiter rule, it successfully blocked all subsequent requests from the same IP address. Below we can see the setup process and results of the WFUZZ fuzzing attempts, including the installation command and the corresponding 403 Forbidden responses.
 
-  <img width="570" alt="p" src="https://github.com/user-attachments/assets/97d30ccd-0a33-44af-bf4c-b027367042ea">
+
   <img width="630" alt="l" src="https://github.com/user-attachments/assets/0926cb6b-1acb-4391-bf7d-9e94505f4235">
 
 - **Installation Command**: 
