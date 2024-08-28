@@ -1,6 +1,6 @@
 ### Milestone 4 Writeup: Cloud Security Implementation
 
-In Milestone 4, we focused on implementing and validating the cloud security measures planned during Milestone 3. The goal was to enhance the security posture of our test environment while working within the constraints of the AWS Academy Learner Lab. Below is a detailed breakdown of the tasks accomplished and the challenges faced during this phase, supplemented by relevant screenshots to illustrate our progress.
+In Milestone 4, we focused on implementing and validating the cloud security measures planned during Milestone 3. The goal was to enhance the security posture of our test environment while working within the constraints of the AWS Academy Learner Lab. What we've done below is documented the steps as well as accompanying screenshots to demonstrate our thought process and progress throughout. 
 
 #### 1. **Web Application Firewall (WAF) Configuration**
 We successfully created a WAF and attached it to the Application Load Balancer (ALB) to protect against common web vulnerabilities such as SQL injection, Cross-Site Scripting (XSS), DDoS attacks, and web hooking. Several managed rule sets were employed, tailored to block specific threats.
@@ -110,4 +110,4 @@ Testing for webhook vulnerabilities was performed as a part of our security asse
 
 
 ### Conclusion
-Despite the limitations imposed by the AWS Academy Learner Lab, we successfully implemented a robust cloud security solution. Our configuration of WAF, Shield, KMS, and security groups, combined with thorough testing, demonstrates a comprehensive approach to securing a cloud-based application environment. The project documentation, including detailed screenshots and command snippets, is available on our project site, showcasing our work from research through implementation.
+Despite the limitations imposed by the AWS Academy Learner Lab, we successfully implemented our desired cloud security solution: our configuration of WAF, Shield, KMS, and security groups, combined with thorough testing, is something we're proud of in demonstrating a robust approach to securing an AWS environment. 
